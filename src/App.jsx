@@ -61,7 +61,7 @@ export default function App() {
       </Flex>
 
       {/* Mobile Sidebar Drawer */}
-      <Drawer isOpen={isOpen} placement="left" onClose={onClose}>
+      <Drawer isOpen={isOpen} placement="right" onClose={onClose}>
         <DrawerOverlay />
         <DrawerContent>
           <DrawerCloseButton />
